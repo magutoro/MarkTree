@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "MarkTree",
+  "version": "0.1.0",
+  "description": "Surfaces scheduling suggestions inside Gmail.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:8787/*",
+    "https://mail.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html"
+}
