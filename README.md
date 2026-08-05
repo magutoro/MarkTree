@@ -1,4 +1,4 @@
-# MarkTree (2026-08-05 + GPT-5.4)
+# MarkTree (2026-03-06 + GPT-5.4)
 
 MarkTree is the first working slice of an AI-assisted scheduling product:
 
